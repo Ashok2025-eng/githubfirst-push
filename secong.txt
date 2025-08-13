@@ -1,3 +1,7 @@
 second file initial commit
+<<<<<<< HEAD
 implement
 fixed password security
+=======
+second file payments features
+>>>>>>> payments
